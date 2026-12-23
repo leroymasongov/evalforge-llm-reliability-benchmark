@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="About | EvalForge" description="Independent AI evaluation and reliability engineering.">
+  <section class="page-hero"><p class="eyebrow">About EvalForge</p><h1>Evidence over<br /><span>assumptions.</span></h1><p>EvalForge is an independent AI evaluation practice focused on making model and agent performance measurable, explainable, and useful to engineering teams.</p></section>
+  <section class="section"><h2>Our mission</h2><p class="muted">Make AI performance measurable, failures visible, and deployments more reliable. We believe evaluation should be a continuous engineering practice grounded in controlled experiments, transparent methods, and clear communication.</p><div class="principles"><article><h3>Independent</h3><p>Evaluation methods and findings should be transparent about scope, assumptions, and limitations.</p></article><article><h3>Evidence-driven</h3><p>Use repeatable tests, defensible scoring, and reproducible analysis rather than unsupported claims.</p></article><article><h3>Practical</h3><p>Turn measured failure modes into engineering priorities and ongoing regression checks.</p></article></div></section>
+</BaseLayout>
+<style>
+.page-hero{padding:100px clamp(22px,9vw,132px);background:#101b2b;color:white}.page-hero h1{font:700 clamp(58px,8vw,96px)/.98 'Space Grotesk',sans-serif;letter-spacing:-.07em;margin:24px 0}.page-hero h1 span{color:#18b6a0}.page-hero>p:last-child{max-width:700px;color:#c3d0dc;font-size:19px;line-height:1.6}.section>.muted{max-width:780px;font-size:18px}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}.principles article{padding:26px;background:#eaf0f4;border-radius:8px}.principles h3{font:600 22px 'Space Grotesk',sans-serif}.principles p{color:#637386;line-height:1.6}@media(max-width:700px){.principles{grid-template-columns:1fr}}
+</style>

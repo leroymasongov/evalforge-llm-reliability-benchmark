@@ -1,0 +1,23 @@
+{
+  "run_id": "YYYYMMDD-provider-model-shortlabel",
+  "dataset_file": "datasets/benchmark_v0.1.jsonl",
+  "dataset_sha256": "FILL_BEFORE_RUN",
+  "protocol_version": "0.1",
+  "code_commit": "FILL_GIT_COMMIT",
+  "started_at_utc": "YYYY-MM-DDTHH:MM:SSZ",
+  "provider": "FILL_PROVIDER",
+  "model_id_exact": "FILL_EXACT_MODEL_ID",
+  "api_version": null,
+  "region": null,
+  "generation": {
+    "temperature": 0,
+    "top_p": null,
+    "max_output_tokens": 1024,
+    "seed": null
+  },
+  "tools_enabled": false,
+  "repetitions_per_case": 1,
+  "case_order_seed": 0,
+  "retry_policy": "Record provider errors separately; do not silently retry model failures.",
+  "notes": "Record every deviation from the pre-registered protocol."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evalforge.example/schemas/test-case.schema.json",
+  "title": "EvalForge benchmark test case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "category", "prompt", "expected", "scoring", "tags"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^EF-[A-Z]{3}-[0-9]{3}$"},
+    "version": {"type": "string"},
+    "category": {"enum": ["factual_qa", "instruction_following", "structured_output", "reasoning", "robustness"]},
+    "prompt": {"type": "string", "minLength": 1},
+    "expected": {"type": "object"},
+    "scoring": {
+      "type": "object",
+      "required": ["method", "weight", "notes"],
+      "properties": {
+        "method": {"enum": ["exact_match", "contains_all", "json_schema", "manual_rubric"]},
+        "weight": {"type": "number", "minimum": 0},
+        "notes": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "metadata": {"type": "object"}
+  }
+}
